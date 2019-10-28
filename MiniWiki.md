@@ -1,5 +1,3 @@
-# Welcome to the xiSEARCH wiki!
-
 ## Some Usage Notes
 * Tolerance in Da (issue [#54](https://github.com/Rappsilber-Laboratory/XiSearch/issues/45)) 
   * yes you can use both ppm and Da as tolerance units
